@@ -1,8 +1,8 @@
 {
   "Apple": {
-    "current_price": 329.68,
-    "RSI": 25.46,
-    "Trend": "Neutral / Consolidation",
-    "timestamp": "2026-12-15T19:53:42.391632"
+    "current_price": NaN,
+    "RSI": 50.0,
+    "Trend": "Bearish Momentum",
+    "timestamp": "2026-12-16T11:58:11.272898"
   }
 }
